@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Your Shopping Cart</h1>
+    <nav>
+      <a href="index.html">Products</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+      <a href="account.html">Account</a>
+    </nav>
+  </header>
+  <main>
+    <section id="cart-items" class="cart-items"></section>
+    <div class="cart-summary">
+      <p>Total: $<span id="cart-total">0.00</span></p>
+      <a href="checkout.html" class="checkout-button">Proceed to Checkout</a>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2024 Simple Ecommerce Store</p>
+  </footer>
+</body>
+</html>
